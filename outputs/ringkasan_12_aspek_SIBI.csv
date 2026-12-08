@@ -1,0 +1,13 @@
+Aspek Pengujian,Hasil
+1. Confusion Matrix,Lihat Tahap 8 (heatmap tersimpan di OUTPUT_DIR)
+2. Overfitting/Underfitting Check,✅ GOOD FIT — model belajar dengan baik tanpa overfitting/underfitting signifikan
+3. Model Complexity,"18,906 parameter total"
+4. Inference Time (TFLite quant.),"0.01 ms/sampel (rata-rata, CPU Colab)"
+5. Model Size (TFLite quantized),23.4 KB
+6. Robustness Lingkungan,Perlu pengujian tambahan (data & device fisik)
+7. Sensitivitas Noise Landmark,Turun 38.92% pada noise σ=0.10
+8. Confidence Threshold (@0.75),Coverage 84.8%
+9. Cross-Device Performance,Perlu pengujian di perangkat fisik
+10. Energy Consumption,Perlu pengujian di perangkat fisik
+11. Stability Frame-to-Frame,Perlu dataset video terpisah
+12. Error Rate per Class (rata-rata),8.36%

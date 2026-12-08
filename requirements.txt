@@ -1,0 +1,14 @@
+# Diperlukan untuk menjalankan notebooks/01_eda.ipynb
+numpy==2.0.1
+pandas==2.2.2
+matplotlib==3.10.0
+seaborn==0.13.2
+scikit-learn==1.6.0
+jupyter==1.0.0
+
+# Diperlukan hanya jika ingin menjalankan ulang notebook pelatihan arsip
+# (notebooks/02_training_mlp.ipynb) beserta dataset citra mentah asli,
+# yang tidak disertakan dalam repositori ini.
+tensorflow==2.20.0
+mediapipe==0.10.35
+opencv-python==4.13.0

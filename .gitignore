@@ -1,0 +1,23 @@
+# Jupyter
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# Sistem operasi
+.DS_Store
+Thumbs.db
+
+# Artefak model (sengaja dikecualikan dari repositori)
+*.h5
+*.tflite
+*.pkl
+hand_landmarker.task
+
+# Dataset yang dikecualikan
+*_augmented.csv
+data/raw_images/
